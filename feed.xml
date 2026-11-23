@@ -253,51 +253,29 @@
   
     
   
-    <item>
-      <title>Morning Brief — Monday, November 02</title>
-      <pubDate>Mon, 02 Nov 2026 05:38:24 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-02.mp3" length="15497088" type="audio/mpeg"/>
-      <guid isPermaLink="false">afe64f80ade9fd34c9742770b65fb4af</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Special Brief — Anthropic IPO</title>
-      <pubDate>Mon, 02 Nov 2026 05:38:40 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/special-2026-11-02-anthropic-ipo.mp3" length="883584" type="audio/mpeg"/>
-      <guid isPermaLink="false">864a5ab4a78517051dbe2a3b83f826b8</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Morning Brief — Tuesday, November 03</title>
-      <pubDate>Tue, 03 Nov 2026 05:40:17 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-03.mp3" length="16161408" type="audio/mpeg"/>
-      <guid isPermaLink="false">860d1a92e1e53425bae0af08b85ac7ac</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Morning Brief — Wednesday, November 04</title>
-      <pubDate>Wed, 04 Nov 2026 05:38:46 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-04.mp3" length="13605888" type="audio/mpeg"/>
-      <guid isPermaLink="false">609b190b347ebb607f5072a977060ab5</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Morning Brief — Friday, November 06</title>
-      <pubDate>Fri, 06 Nov 2026 05:49:27 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-06.mp3" length="16406784" type="audio/mpeg"/>
-      <guid isPermaLink="false">be2fa62bd5db871d1216f4fdf67447c2</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
     <item>
       <title>Morning Brief — Thursday, November 12</title>
       <pubDate>Thu, 12 Nov 2026 08:40:17 +0000</pubDate>
       <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-12.mp3" length="17643648" type="audio/mpeg"/>
       <guid isPermaLink="false">ecc531e454b5b71b39bb7bbcf94cb040</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
+  
+    <item>
+      <title>Morning Brief — Monday, November 23</title>
+      <pubDate>Mon, 23 Nov 2026 05:38:27 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-23.mp3" length="17925504" type="audio/mpeg"/>
+      <guid isPermaLink="false">0de3de017d04ec4d2252a46020d51780</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
   </channel>
