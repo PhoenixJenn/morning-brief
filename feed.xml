@@ -278,5 +278,13 @@
       <guid isPermaLink="false">0de3de017d04ec4d2252a46020d51780</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
+  
+    <item>
+      <title>Morning Brief — Tuesday, November 24</title>
+      <pubDate>Tue, 24 Nov 2026 05:37:59 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-24.mp3" length="15603456" type="audio/mpeg"/>
+      <guid isPermaLink="false">de12b79db24e6c58b4d32a3c0be72e92</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
   </channel>
 </rss>

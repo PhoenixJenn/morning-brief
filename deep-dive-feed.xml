@@ -78,5 +78,13 @@
       <guid isPermaLink="false">ae4587b6626e5625498ebc8943892547</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
+  
+    <item>
+      <title>Deep Dive — Tuesday, November 24</title>
+      <pubDate>Tue, 24 Nov 2026 05:40:12 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/deepdive-2026-11-24.mp3" length="7186944" type="audio/mpeg"/>
+      <guid isPermaLink="false">12478df23d2823358df13d9a71014ac9</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
   </channel>
 </rss>
