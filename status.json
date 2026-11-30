@@ -1,9 +1,11 @@
 {
-  "date": "2026-11-26",
-  "run_at": "2026-11-26 05:39:30",
+  "date": "2026-11-30",
+  "run_at": "2026-11-30 05:40:24",
   "regular_brief": true,
-  "special_brief": false,
-  "active_events": [],
+  "special_brief": true,
+  "active_events": [
+    "AWS re:Invent 2026"
+  ],
   "deep_dive": true,
   "status": "ok"
 }
