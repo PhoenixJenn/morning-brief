@@ -352,5 +352,13 @@
       <guid isPermaLink="false">b289b811f2428fa47ba16b925c7b8804</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
+  
+    <item>
+      <title>Special Brief — AWS re:Invent 2026</title>
+      <pubDate>Fri, 04 Dec 2026 05:37:48 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/special-2026-12-04-aws-reinvent-2026.mp3" length="1070976" type="audio/mpeg"/>
+      <guid isPermaLink="false">df90ad36e9143bf8a350b88a06027859</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
   </channel>
 </rss>
