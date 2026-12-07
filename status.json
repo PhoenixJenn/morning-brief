@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-04",
-  "run_at": "2026-12-04 05:40:38",
+  "date": "2026-12-07",
+  "run_at": "2026-12-07 05:39:47",
   "regular_brief": true,
-  "special_brief": true,
+  "special_brief": false,
   "active_events": [
-    "AWS re:Invent 2026"
+    "NeurIPS 2026",
+    "IEEE Humanoids 2026"
   ],
-  "deep_dive": false,
+  "deep_dive": true,
   "status": "ok"
 }
