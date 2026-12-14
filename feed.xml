@@ -273,21 +273,9 @@
   
     
   
-    <item>
-      <title>Morning Brief — Monday, November 30</title>
-      <pubDate>Mon, 30 Nov 2026 05:37:43 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-11-30.mp3" length="14769792" type="audio/mpeg"/>
-      <guid isPermaLink="false">bdadcbedb3f9469487d2253eb4732911</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Special Brief — AWS re:Invent 2026</title>
-      <pubDate>Mon, 30 Nov 2026 05:38:07 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/special-2026-11-30-aws-reinvent-2026.mp3" length="1680384" type="audio/mpeg"/>
-      <guid isPermaLink="false">df90ad36e9143bf8a350b88a06027859</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
     <item>
       <title>Morning Brief — Tuesday, December 01</title>
@@ -374,6 +362,14 @@
       <pubDate>Fri, 11 Dec 2026 05:38:05 +0000</pubDate>
       <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-11.mp3" length="16485120" type="audio/mpeg"/>
       <guid isPermaLink="false">e13f90f8982600b6fb8bb925fb434cd0</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
+  
+    <item>
+      <title>Morning Brief — Monday, December 14</title>
+      <pubDate>Mon, 14 Dec 2026 05:37:19 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-14.mp3" length="13918464" type="audio/mpeg"/>
+      <guid isPermaLink="false">56b5c8ffb302626ea499fb4f920dccd6</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
   </channel>

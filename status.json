@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-11",
-  "run_at": "2026-12-11 05:40:42",
+  "date": "2026-12-14",
+  "run_at": "2026-12-14 05:39:26",
   "regular_brief": true,
   "special_brief": false,
   "active_events": [
-    "NeurIPS 2026",
-    "IEEE Humanoids 2026"
+    "NeurIPS 2026"
   ],
   "deep_dive": true,
   "status": "ok"
