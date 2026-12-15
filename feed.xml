@@ -360,5 +360,13 @@
       <guid isPermaLink="false">56b5c8ffb302626ea499fb4f920dccd6</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
+  
+    <item>
+      <title>Morning Brief — Tuesday, December 15</title>
+      <pubDate>Tue, 15 Dec 2026 06:55:53 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-15.mp3" length="15250560" type="audio/mpeg"/>
+      <guid isPermaLink="false">0589b130807e950576636e0b8ade36fa</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
   </channel>
 </rss>
