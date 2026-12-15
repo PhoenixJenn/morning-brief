@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-14",
-  "run_at": "2026-12-14 05:39:26",
+  "date": "2026-12-15",
+  "run_at": "2026-12-15 05:39:23",
   "regular_brief": true,
   "special_brief": false,
-  "active_events": [
-    "NeurIPS 2026"
-  ],
-  "deep_dive": true,
+  "active_events": [],
+  "deep_dive": false,
   "status": "ok"
 }
