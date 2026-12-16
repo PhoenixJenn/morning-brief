@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-15",
-  "run_at": "2026-12-15 05:39:23",
+  "date": "2026-12-16",
+  "run_at": "2026-12-16 05:40:06",
   "regular_brief": true,
   "special_brief": false,
   "active_events": [],
-  "deep_dive": false,
+  "deep_dive": true,
   "status": "ok"
 }
