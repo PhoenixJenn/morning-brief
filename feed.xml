@@ -285,29 +285,11 @@
   
     
   
-    <item>
-      <title>Morning Brief — Thursday, December 03</title>
-      <pubDate>Thu, 03 Dec 2026 05:36:38 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-03.mp3" length="12563328" type="audio/mpeg"/>
-      <guid isPermaLink="false">b289b811f2428fa47ba16b925c7b8804</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Special Brief — AWS re:Invent 2026</title>
-      <pubDate>Fri, 04 Dec 2026 05:37:48 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/special-2026-12-04-aws-reinvent-2026.mp3" length="1070976" type="audio/mpeg"/>
-      <guid isPermaLink="false">df90ad36e9143bf8a350b88a06027859</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
-    <item>
-      <title>Morning Brief — Monday, December 07</title>
-      <pubDate>Mon, 07 Dec 2026 05:37:20 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-07.mp3" length="14083584" type="audio/mpeg"/>
-      <guid isPermaLink="false">db7504dc8e1b261ecc3132eeb19fd82b</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
     <item>
       <title>Morning Brief — Tuesday, December 08</title>
@@ -362,6 +344,14 @@
       <pubDate>Wed, 16 Dec 2026 05:37:39 +0000</pubDate>
       <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-16.mp3" length="14540160" type="audio/mpeg"/>
       <guid isPermaLink="false">8796f643f054bd5f3fc3a850329b8cc4</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
+  
+    <item>
+      <title>Morning Brief — Monday, December 21</title>
+      <pubDate>Mon, 21 Dec 2026 08:37:45 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-21.mp3" length="15121536" type="audio/mpeg"/>
+      <guid isPermaLink="false">7d018b2e93e32558242d1aa7aaa0064a</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
   </channel>
