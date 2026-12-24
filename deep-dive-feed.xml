@@ -87,13 +87,7 @@
   
     
   
-    <item>
-      <title>Deep Dive — Thursday, December 10</title>
-      <pubDate>Thu, 10 Dec 2026 05:41:00 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/deepdive-2026-12-10.mp3" length="7372800" type="audio/mpeg"/>
-      <guid isPermaLink="false">c8a8fcba90a179b5315af375c7f42d3f</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
     <item>
       <title>Deep Dive — Friday, December 11</title>
@@ -148,6 +142,14 @@
       <pubDate>Wed, 23 Dec 2026 05:40:53 +0000</pubDate>
       <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/deepdive-2026-12-23.mp3" length="7848192" type="audio/mpeg"/>
       <guid isPermaLink="false">c26977c72b7663c0546d15047c308481</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
+  
+    <item>
+      <title>Deep Dive — Thursday, December 24</title>
+      <pubDate>Thu, 24 Dec 2026 05:39:09 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/deepdive-2026-12-24.mp3" length="7567872" type="audio/mpeg"/>
+      <guid isPermaLink="false">133ff97252c02f7ad9c580de972d5e04</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
   </channel>
