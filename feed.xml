@@ -301,13 +301,7 @@
   
     
   
-    <item>
-      <title>Morning Brief — Tuesday, December 15</title>
-      <pubDate>Tue, 15 Dec 2026 06:55:53 +0000</pubDate>
-      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-15.mp3" length="15250560" type="audio/mpeg"/>
-      <guid isPermaLink="false">0589b130807e950576636e0b8ade36fa</guid>
-      <itunes:duration>2700</itunes:duration>
-    </item>
+    
   
     <item>
       <title>Morning Brief — Wednesday, December 16</title>
@@ -362,6 +356,14 @@
       <pubDate>Mon, 28 Dec 2026 05:38:29 +0000</pubDate>
       <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-28.mp3" length="18467328" type="audio/mpeg"/>
       <guid isPermaLink="false">bbf9e736a9bf788d28b9a153d5c1806e</guid>
+      <itunes:duration>2700</itunes:duration>
+    </item>
+  
+    <item>
+      <title>Morning Brief — Tuesday, December 29</title>
+      <pubDate>Tue, 29 Dec 2026 05:38:04 +0000</pubDate>
+      <enclosure url="https://pub-f3e7015d6403424da2cfcf8b1f9060ac.r2.dev/output/brief-2026-12-29.mp3" length="16783872" type="audio/mpeg"/>
+      <guid isPermaLink="false">0bf085f6981630c860086f3165e14b4b</guid>
       <itunes:duration>2700</itunes:duration>
     </item>
   </channel>
